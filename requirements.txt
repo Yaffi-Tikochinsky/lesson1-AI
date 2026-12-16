@@ -1,0 +1,2 @@
+anthropic>=2.14   # for agent_with_sdk.py
+requests>=2.32    # for agent_no_sdk.py
